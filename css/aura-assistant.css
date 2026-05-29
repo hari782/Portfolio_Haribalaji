@@ -142,11 +142,33 @@
 .aura-chat-messages {
     flex: 1;
     overflow-y: auto;
+    overflow-x: hidden;
     padding: 1.5rem;
     display: flex;
     flex-direction: column;
     gap: 1rem;
     max-height: 400px;
+    min-height: 300px;
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for chat messages */
+.aura-chat-messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+.aura-chat-messages::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.aura-chat-messages::-webkit-scrollbar-thumb {
+    background: rgba(0, 212, 255, 0.5);
+    border-radius: 10px;
+}
+
+.aura-chat-messages::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 212, 255, 0.7);
 }
 
 .aura-chat-messages::-webkit-scrollbar {

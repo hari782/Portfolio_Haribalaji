@@ -19,13 +19,13 @@ const AURA_CONFIG = {
     // Gemini AI Configuration with Multiple API Keys for Redundancy
     gemini: {
         apiKeys: [
-            'AIzaSyAfk_LVwDkw27e4uXR3U6q3922QGxtTim0',  // Primary API Key
-            'AIzaSyAfCsQGOMLCVgSzCDVMiKC82OvXkEGoHLo'   // Backup API Key
+            'AIzaSyAb8RN6IVKm9qml76HuFPHkVo3kBG_XafIdi3-Jwk62vhQBKW3A',  // Primary API Key (AURA API 1)
+            'AIzaSyAb8RN6J50ieUvzFWCVYM-hZtGsik5eLUjIvUUNu2x_FPmjZ84w'   // Backup API Key (AURA API 2)
         ],
         currentKeyIndex: 0,
-        model: 'gemini-2.5-flash',
-        apiUrl: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent',
-        maxRetries: 2,
+        model: 'gemini-1.5-flash',
+        apiUrl: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent',
+        maxRetries: 1,
         timeout: 10000, // 10 seconds
         keyResetTimeout: null // Timer for resetting to primary key
     }
